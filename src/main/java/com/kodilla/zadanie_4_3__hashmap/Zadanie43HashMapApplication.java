@@ -2,7 +2,6 @@ package com.kodilla.zadanie_4_3__hashmap;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.util.RouteMatcher;
 
 import java.util.*;
 
@@ -30,6 +29,9 @@ public class Zadanie43HashMapApplication {
             ourFavoriteColours.put(entry.getKey(), entry.getValue());
         for (Map.Entry<Integer,String> entry: myFriendsFavoriteColours.entrySet())
             ourFavoriteColours.put(entry.getKey(), entry.getValue());
+
+        for (Map.Entry<Integer,String> entry: ourFavoriteColours.entrySet())
+            System.out.println(entry.getKey() + " " + entry.getValue());
     }
 
 }
